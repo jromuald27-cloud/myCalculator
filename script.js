@@ -107,3 +107,18 @@ function inputNumber(number) {
     
     updateDisplay(input);
 }
+
+function inputDecimal() {
+
+   if(input.includes(".")) {
+    return;
+   }
+
+   if (input === "0" || input === "") {
+        input = "0.";
+    } else {
+        input += "."; 
+    }
+    
+    updateDisplay(input);
+}
