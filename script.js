@@ -38,7 +38,7 @@ function addNum(num1, num2) {
 }
 
 const result = addNum(200, 60);
-console.log("The result is: " + result);
+
 
 
 function subtractNum(num1, num2) {
@@ -46,21 +46,21 @@ function subtractNum(num1, num2) {
 }
 
 const result2 = subtractNum(200, 60);
-console.log("The result is: " + result2);
+
 
 function multiplyNum(num1, num2) {
     return num1 * num2;
 }
 
 const result3 = multiplyNum(200, 60);
-console.log("The result is: " + result3);
+
 
 function divideNum(num1, num2) {
     return num1 / num2;
 }
 
 const result4 = divideNum(200, 60);
-console.log("The result is: " + result4);
+
 
 function operate(num1, num2, operation) {
     switch (operation) {
@@ -78,23 +78,23 @@ function operate(num1, num2, operation) {
 }
 
 const result5 = operate(200, 60, 'add');
-console.log("The result is: " + result5);
+
 
 const result6 = operate(200, 60, 'subtract');
-console.log("The result is: " + result6);
+
 
 const result7 = operate(200, 60, 'multiply');
-console.log("The result is: " + result7);
+
 
 const result8 = operate(200, 60, 'divide');
-console.log("The result is: " + result8);
+
 
 function clearCalculator() {
     input = "";
     firstOperand = null;
     operator = null;
     secondOperand = false; 
-    
+
     updateDisplay("0");
 }
 
