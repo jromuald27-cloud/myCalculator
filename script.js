@@ -88,3 +88,22 @@ console.log("The result is: " + result7);
 
 const result8 = operate(200, 60, 'divide');
 console.log("The result is: " + result8);
+
+function clearCalculator() {
+    input = "";
+    firstOperand = null;
+    operator = null;
+    secondOperand = false; 
+    
+    updateDisplay("0");
+}
+
+function inputNumber(number) {
+    if (input === "0" || input === "") {
+        input = number;
+    } else {
+        input += number; 
+    }
+    
+    updateDisplay(input);
+}
