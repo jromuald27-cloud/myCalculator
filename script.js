@@ -37,29 +37,17 @@ function addNum(num1, num2) {
     return num1 + num2;
 }
 
-const result = addNum(200, 60);
-
-
-
 function subtractNum(num1, num2) {
     return num1 - num2;
 }
-
-const result2 = subtractNum(200, 60);
-
 
 function multiplyNum(num1, num2) {
     return num1 * num2;
 }
 
-const result3 = multiplyNum(200, 60);
-
-
 function divideNum(num1, num2) {
     return num1 / num2;
 }
-
-const result4 = divideNum(200, 60);
 
 
 function operate(num1, num2, operation) {
@@ -132,4 +120,19 @@ function handleOperator(nextOperator) {
     firstOperand = parseFloat(input);
     operator = nextOperator;
     secondOperand = true;
+}
+
+function calculate() {
+    if (firstOperand === null || operator === null || input === "") {
+    return;
+}
+       
+    const secondOperand = parseFloat(input); 
+const finalResult = operate(firstOperand, secondOperand, operator);
+updateDisplay(finalResult);
+
+input = String(finalResult); 
+firstOperand = null;
+operator = null;
+secondOperand = false;
 }
