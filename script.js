@@ -99,6 +99,11 @@ function clearCalculator() {
 }
 
 function inputNumber(number) {
+    if (secondOperand){
+        input = "";
+        secondOperand = false;
+    }    
+
     if (input === "0" || input === "") {
         input = number;
     } else {
@@ -121,4 +126,10 @@ function inputDecimal() {
     }
     
     updateDisplay(input);
+}
+
+function handleOperator(nextOperator) {
+    firstOperand = parseFloat(input);
+    operator = nextOperator;
+    secondOperand = true;
 }
